@@ -1,5 +1,7 @@
 # VestaFlow Building
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template dashboard responsif untuk operasional penyewaan properti. Gunakan untuk menampilkan metrik, menelusuri pipeline leasing, dan mencoba pengelolaan prospek, tur, aplikasi, perpanjangan sewa, serta tugas.
 
 **[Buka demo publik ↗](https://laluarifta.github.io/vestaflow_building/)**
